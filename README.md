@@ -1,12 +1,12 @@
 # FilesToClipboard
 
-[![Purpose Source](https://api.purposesource.org/badge/repo/R_kgDOOAeWjQ.svg)](https://purposesource.org/registry/repo/R_kgDOOAeWjQ)
+[![Purpose Source](https://api.purposesource.org/badge/repo/R_kgDOWahs7w.svg)](https://purposesource.org/registry/repo/R_kgDOWahs7w)
 
-<!-- Purpose Source README kit: start. Purpose Source's adoption tool changes this part only when a maintainer asks it to; to remove it, delete it down to the end line. ps:v1 kit=card+noname+mark+contributors+maintainers place=auto repo=R_kgDOOAeWjQ fp=289181ab -->
+<!-- Purpose Source README kit: start. Purpose Source's adoption tool changes this part only when a maintainer asks it to; to remove it, delete it down to the end line. ps:v1 kit=card+noname+mark+contributors+maintainers place=auto repo=R_kgDOWahs7w fp=289181ab -->
 <p>
-<a href="https://purposesource.org/registry/repo/R_kgDOOAeWjQ"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://api.purposesource.org/badge/repo/R_kgDOOAeWjQ-license-noname-dark.svg">
-  <img src="https://api.purposesource.org/badge/repo/R_kgDOOAeWjQ-license-noname.svg" width="440" alt="Purpose Source card for DimitrieVatra/FilesToClipboard, live from purposesource.org: who may use it free, and where large companies' licence fees go">
+<a href="https://purposesource.org/registry/repo/R_kgDOWahs7w"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.purposesource.org/badge/repo/R_kgDOWahs7w-license-noname-dark.svg">
+  <img src="https://api.purposesource.org/badge/repo/R_kgDOWahs7w-license-noname.svg" width="440" alt="Purpose Source card for DimitrieVatra/FilesToClipboard, live from purposesource.org: who may use it free, and where large companies' licence fees go">
 </picture></a>
 <br>Using this at work? <a href="https://purposesource.org/pricing?repo=DimitrieVatra/FilesToClipboard">Check whether your company needs to pay →</a>
 <br>Contributing? <a href="https://purposesource.org/for/contributors">Get certified for your charitable work →</a>
