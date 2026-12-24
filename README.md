@@ -2,7 +2,7 @@
 
 [![Purpose Source](https://api.purposesource.org/badge/repo/R_kgDOWahs7w.svg)](https://purposesource.org/registry/repo/R_kgDOWahs7w)
 
-<!-- Purpose Source README kit: start. Purpose Source's adoption tool changes this part only when a maintainer asks it to; to remove it, delete it down to the end line. ps:v1 kit=card+noname+mark+contributors+maintainers place=auto repo=R_kgDOWahs7w fp=289181ab -->
+<!-- Purpose Source README kit: start. Purpose Source's adoption tool changes this part only when a maintainer asks it to; to remove it, delete it down to the end line. ps:v1 kit=card+noname+mark+contributors+maintainers place=auto repo=R_kgDOWahs7w fp=d85f9e7b -->
 <p>
 <a href="https://purposesource.org/registry/repo/R_kgDOWahs7w"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.purposesource.org/badge/repo/R_kgDOWahs7w-license-noname-dark.svg">
